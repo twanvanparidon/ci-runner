@@ -1,7 +1,7 @@
 # Tools for the images in this directory. Lock with `task images:lock`.
 registries:
   - type: standard
-    ref: v4.573.1
+    ref: v4.611.0
 checksum:
   enabled: true
   require_checksum: true
@@ -9,5 +9,5 @@ checksum:
     - linux/amd64
     - linux/arm64
 packages:
-  - name: go-task/task@v3.54.0
+  - name: go-task/task@v3.55.0
   - name: jqlang/jq@jq-1.8.2
